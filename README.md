@@ -1,2 +1,2 @@
 # Otomoney
-Money management for families and couples
+Money management for families
